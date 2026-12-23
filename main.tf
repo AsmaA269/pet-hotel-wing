@@ -28,7 +28,7 @@ locals {
 resource "azurerm_resource_group" "wing" {
   name     = local.wing_resource_name
   location = var.location
-  tags     = local.tags
+  tags     = merge(local.tags, { cleaned_by = "asma" })
 }
 
 resource "random_string" "suffix" {

@@ -5,3 +5,7 @@ output "website_url" {
 output "guest_count" {
   value = length(var.guests)
 }
+
+output "resource_group" {
+  value = azurerm_resource_group.wing.name
+}
